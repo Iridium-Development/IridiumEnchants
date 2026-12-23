@@ -5,7 +5,7 @@ plugins {
 }
 
 group = "com.iridium"
-version = "4.1.9"
+version = "4.1.10"
 description = "IridiumEnchants"
 
 repositories {
@@ -16,7 +16,7 @@ repositories {
     maven("https://ci.ender.zone/plugin/repository/everything/")
     maven("https://jitpack.io")
     maven("https://nexus.iridiumdevelopment.net/repository/maven-releases/")
-    maven("https://papermc.io/repo/repository/maven-public/")
+    maven("https://repo.papermc.io/repository/maven-public/")
     maven("https://repo.rosewooddev.io/repository/public/")
     maven("https://maven.enginehub.org/repo/")
     maven("https://repo.codemc.org/repository/maven-public/")
@@ -26,7 +26,7 @@ repositories {
 dependencies {
     // Dependencies that we want to shade in
     implementation("org.jetbrains:annotations:26.1.0")
-    implementation("com.iridium:IridiumCore:2.0.15")
+    implementation("com.iridium:IridiumCore:2.0.18")
     implementation("org.bstats:bstats-bukkit:3.2.1")
     implementation("com.jeff_media:SpigotUpdateChecker:3.0.4")
 
@@ -34,8 +34,8 @@ dependencies {
     compileOnly("org.projectlombok:lombok:1.18.46")
     compileOnly("org.spigotmc:spigot-api:1.21.1-R0.1-SNAPSHOT")
     compileOnly("me.clip:placeholderapi:2.12.2")
-    compileOnly("com.iridium:IridiumSkyblock:4.1.4")
-    compileOnly("com.massivecraft.massivesuper:MassiveCore:2.14.0")
+    compileOnly("com.iridium:IridiumSkyblock:4.1.6")
+    compileOnly("com.massivecraft.massivecore:MassiveCore:3.3.0")
     compileOnly("com.massivecraft.factions:Factions:3.3.0")
     compileOnly("com.massivecraft:Factions:1.6.9.5-4.1.4-STABLE") {
         exclude("com.darkblade12")

@@ -151,7 +151,7 @@ jobs:
             spigot
             purpur
           game-versions: |
-            >=1.7 <=1.21.10
+            >=1.7 <=26.3
 
       - if: github.event.release.prerelease == false
         name: Publish to Modrinth (Release)
@@ -169,4 +169,4 @@ jobs:
             spigot
             purpur
           game-versions: |
-            >=1.7 <=1.21.10
+            >=1.7 <=26.3
