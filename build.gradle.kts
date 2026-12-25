@@ -31,7 +31,7 @@ dependencies {
     implementation("com.jeff_media:SpigotUpdateChecker:3.0.4")
 
     // Other dependencies that are not required or already available at runtime
-    compileOnly("org.projectlombok:lombok:1.18.46")
+    compileOnly("org.projectlombok:lombok:1.18.48")
     compileOnly("org.spigotmc:spigot-api:1.21.1-R0.1-SNAPSHOT")
     compileOnly("me.clip:placeholderapi:2.12.3")
     compileOnly("com.iridium:IridiumSkyblock:4.1.9")
@@ -48,7 +48,7 @@ dependencies {
     compileOnly("com.bgsoftware:SuperiorSkyblockAPI:2026.1")
 
     // Enable lombok annotation processing
-    annotationProcessor("org.projectlombok:lombok:1.18.46")
+    annotationProcessor("org.projectlombok:lombok:1.18.48")
 }
 
 tasks {
